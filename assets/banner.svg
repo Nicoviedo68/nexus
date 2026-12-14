@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Nexus · Asistente de IA multimodal</title>
+  <desc id="bannerDesc">Banner de Nexus, asistente de IA multimodal de Cortech. Fondo azul marino con acentos cian y violeta.</desc>
+  <defs>
+    <linearGradient id="word" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="74" y1="0" x2="360" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#22d3ee"/>
+      <stop offset="78%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="55%" cy="45%" r="75%">
+      <stop offset="40%" stop-color="#040814" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#040814" stop-opacity="0.72"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#22d3ee" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+    <style>
+      .orb-a { animation: driftA 16s ease-in-out infinite alternate; }
+      .orb-b { animation: driftB 18s ease-in-out infinite alternate; }
+      .spin { transform-box: fill-box; transform-origin: center; animation: spin 28s linear infinite; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s ease-in-out infinite; }
+      .bar { transform-box: fill-box; transform-origin: center bottom; animation: eq 1.15s ease-in-out infinite; }
+      .node { transform-box: fill-box; transform-origin: center; animation: node 3.4s ease-in-out infinite; }
+      @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(46px, 30px); } }
+      @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(-38px, -26px); } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @keyframes eq { 0%, 100% { transform: scaleY(0.28); } 50% { transform: scaleY(1); } }
+      @keyframes node { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .orb-a, .orb-b, .spin, .pulse, .bar, .node { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="460" fill="#040814"/>
+  <rect width="1200" height="460" fill="url(#grid)"/>
+  <g class="orb-a" filter="url(#glow)">
+    <circle cx="160" cy="70" r="150" fill="#22d3ee" opacity="0.28"/>
+  </g>
+  <g class="orb-b" filter="url(#glow)">
+    <circle cx="1080" cy="400" r="170" fill="#a78bfa" opacity="0.32"/>
+  </g>
+  <rect width="1200" height="460" fill="url(#vignette)"/>
+
+  <g transform="translate(860,78)" fill="none" stroke-linecap="round">
+    <g class="spin">
+      <circle cx="150" cy="150" r="132" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.25" stroke-dasharray="6 14"/>
+    </g>
+    <circle cx="150" cy="150" r="96" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1"/>
+    <g stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.25">
+      <path d="M150 54 L214 108 L196 196 L104 196 L86 108 Z"/>
+      <path d="M150 54 L150 150 L214 108 M150 150 L196 196 M150 150 L104 196 M150 150 L86 108"/>
+    </g>
+    <g fill="#22d3ee">
+      <circle class="node" cx="150" cy="54" r="5" style="animation-delay:0s"/>
+      <circle class="node" cx="214" cy="108" r="4" style="animation-delay:.4s"/>
+      <circle class="node" cx="196" cy="196" r="4.5" style="animation-delay:.8s"/>
+      <circle class="node" cx="104" cy="196" r="4" style="animation-delay:1.2s"/>
+      <circle class="node" cx="86" cy="108" r="4.5" style="animation-delay:1.6s"/>
+      <circle cx="150" cy="150" r="7" fill="#a78bfa"/>
+    </g>
+    <circle class="pulse" cx="150" cy="150" r="18" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+  </g>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="72" y="148" fill="#22d3ee" font-size="15" font-weight="600" letter-spacing="5.5">CORTECH</text>
+    <text x="72" y="248" fill="url(#word)" font-size="108" font-weight="700" letter-spacing="-2">Nexus</text>
+    <text x="74" y="302" fill="#e7eef8" font-size="28" font-weight="500">Asistente de IA multimodal</text>
+    <path d="M74 322 H360" stroke="url(#line)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="74" y="368" fill="#9fb0c3" font-size="18">Texto · voz · imagen · video · PDF</text>
+    <g transform="translate(74,396)">
+      <circle class="pulse" cx="6" cy="6" r="6" fill="#22d3ee"/>
+      <circle cx="6" cy="6" r="3" fill="#22d3ee"/>
+      <text x="20" y="11" fill="#e7eef8" font-size="15" font-weight="600">Demo en vivo</text>
+      <text x="148" y="11" fill="#a78bfa" font-size="15">En producción</text>
+      <g transform="translate(292,-8)">
+        <rect class="bar" x="0" y="4" width="3" height="14" rx="1.5" fill="#22d3ee" style="animation-delay:0s"/>
+        <rect class="bar" x="7" y="0" width="3" height="18" rx="1.5" fill="#22d3ee" style="animation-delay:.12s"/>
+        <rect class="bar" x="14" y="6" width="3" height="12" rx="1.5" fill="#a78bfa" style="animation-delay:.24s"/>
+        <rect class="bar" x="21" y="2" width="3" height="16" rx="1.5" fill="#22d3ee" style="animation-delay:.36s"/>
+        <rect class="bar" x="28" y="7" width="3" height="11" rx="1.5" fill="#a78bfa" style="animation-delay:.48s"/>
+        <rect class="bar" x="35" y="3" width="3" height="15" rx="1.5" fill="#22d3ee" style="animation-delay:.6s"/>
+      </g>
+    </g>
+  </g>
+</svg>
